@@ -112,51 +112,51 @@ const technologies = [
 
 const experiences = [
   {
-    title: "React.js Developer",
-    icon: reactjs,
-    iconBg: "#383E56",
-    
-    points: [
-      "Developed responsive, scalable, and reusable UI components in React.js, improving code maintainability and reducing development time.",
-      "Integrated REST APIs and optimized state management with React hooks/Redux, enabling smooth data flow and dynamic updates.",
-      "Improved application performance through lazy loading, memoization, and efficient rendering strategies, cutting load times significantly.",
-      "Deployed full-stack applications on platforms like Vercel/Netlify, ensuring reliability, accessibility, and seamless user experience.",
-    ],
-  },
-  {
-    title: "Backend Developer",
+    title: "Backend Development",
     icon: backend,
     iconBg: "#E6DEDD",
-    
+
     points: [
-      "Designed and developed robust backend systems using Node.js/Express, ensuring efficient server-side logic and API functionality.",
-      "Built and integrated RESTful APIs and managed databases (MongoDB/MySQL/PostgreSQL) for reliable data storage and retrieval.",
-      "Implemented authentication, authorization, and role-based access control for secure applications.",
-      "Optimized server performance, handled error management, and deployed backend services on platforms like AWS, Heroku, or DigitalOcean.",
+      "Built and deployed RESTful APIs with Node.js/Express at IBM, handling real production traffic.",
+      "Designed MongoDB schemas and indexes to solve real problems — like preventing double-booking with a compound unique index.",
+      "Implemented JWT authentication and role-based access control across multiple projects.",
+      "Set up and maintained CI/CD pipelines at IBM, automating build and deployment steps.",
     ],
   },
   {
-    title: "Web Developer",
-    icon: web,
+    title: "Frontend Development",
+    icon: reactjs,
     iconBg: "#383E56",
-    
+
     points: [
-      "Developed responsive and interactive web applications using HTML, CSS, JavaScript, and modern frameworks like React.js.",
-      "Integrated REST APIs and managed application state with React hooks or Redux to ensure smooth data flow.",
-      "Optimized website performance through efficient rendering, code splitting, and lazy loading, improving load times and user experience.",
-      "Deployed web applications on platforms like Vercel, Netlify, or AWS, ensuring accessibility, reliability, and cross-browser compatibility.",
+      "Built responsive React interfaces with role-based dashboards for patients, doctors, and admins in Prescripto.",
+      "Built API-driven UIs in QuickCart, rendering product listings dynamically from backend data.",
+      "Styled all projects with Tailwind CSS using a mobile-first approach for consistent responsiveness.",
+      "Optimized rendering and data flow between frontend state and backend APIs.",
     ],
   },
   {
-    title: "Full stack Developer",
+    title: "Full Stack Development",
     icon: creator,
     iconBg: "#E6DEDD",
-    
+
     points: [
-      "Developed full-stack web applications using React.js for the frontend and Node.js/Express for the backend, ensuring seamless functionality.",
-      "Designed and integrated RESTful APIs and managed databases (MongoDB/MySQL/PostgreSQL) for efficient data handling.",
-      "Implemented state management with Redux/Context API, authentication, and role-based access control for secure and dynamic apps.",
-      "Deployed end-to-end applications on platforms like Vercel, Netlify, or AWS, ensuring scalability, performance, and cross-platform reliability.",
+      "Owned projects end-to-end — schema design, API routes, frontend integration, and deployment.",
+      "Solved real backend problems like concurrency-safe booking and server-side filtering for scale.",
+      "Designed extensible backend structures to support future features like orders and payments.",
+      "Practiced backend architecture decisions outside of coursework, across multiple self-driven projects.",
+    ],
+  },
+  {
+    title: "Web Development",
+    icon: web,
+    iconBg: "#383E56",
+
+    points: [
+      "Built and shipped full-stack web applications from scratch, from database to deployed UI.",
+      "Deployed applications on Vercel and Render with environment-based configuration.",
+      "Debugged production issues via structured testing, reducing recurring bugs at IBM.",
+      "Implemented input validation and error-handling middleware to prevent failures before production.",
     ],
   },
 ];
