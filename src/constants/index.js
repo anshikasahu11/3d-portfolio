@@ -17,7 +17,7 @@ import {
   docker,
   quickcart,
   medier,
-  tripguide,
+  brainboard,
   threejs,
 } from "../assets";
 
@@ -232,25 +232,25 @@ const projects = [
     source_code_link: "https://github.com/anshikasahu11/doc.appointment",
   },
   {
-    name: "Trip Guide",
+    name: "BrainBoard",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "Real-time collaborative workspace where developer teams write documents together, manage tasks on a Kanban board, share code snippets, and see who is online and editing, with search, notifications and an AI assistant, all in one place.",
     tags: [
       {
         name: "nextjs",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "socketio",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "jwt",
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
-    source_code_link: "https://github.com/",
+    image: brainboard,
+    source_code_link: "https://github.com/anshikasahu11/BrainBoard-",
   },
 ];
 
