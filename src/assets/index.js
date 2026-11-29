@@ -28,7 +28,8 @@ import tesla from "./company/tesla.png";
 
 import quickcart from "./quickcart.png";
 import medier from "./medier.png";
-import tripguide from "./tripguide.png";
+import brainboard from "./brainboard.png";
+
 
 export {
   logo,
@@ -58,5 +59,5 @@ export {
   tesla,
   quickcart,
   medier,
-  tripguide,
+  brainboard,
 };
